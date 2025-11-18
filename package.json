@@ -1,0 +1,36 @@
+{
+  "name": "coffee-shop-pos-api",
+  "version": "1.0.0",
+  "description": "ExpressJS API untuk Coffee Shop POS + Membership + Inventory (Supabase)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.47.1",
+    "axios": "^1.13.2",
+    "base64-arraybuffer": "^1.0.2",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2",
+    "multer": "^2.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "keywords": [
+    "express",
+    "supabase",
+    "pos",
+    "inventory",
+    "membership",
+    "voucher",
+    "banner",
+    "api"
+  ],
+  "author": "YG Tech Indonesia",
+  "license": "MIT"
+}

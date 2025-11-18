@@ -1,0 +1,102 @@
+# ===============================
+# Node Dependencies
+# ===============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Lock files (optional, bebas)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ===============================
+# Build Output (TypeScript / Babel)
+# ===============================
+dist/
+build/
+lib/
+out/
+
+# ts incremental
+*.tsbuildinfo
+
+# ===============================
+# Environment Variables
+# ===============================
+.env
+.env.*
+!.env.example
+
+# ===============================
+# Logs
+# ===============================
+logs/
+*.log
+*.gz
+*.out
+*.err
+
+# PM2 logs
+.pm2/logs/
+.pm2/pids/
+
+# ===============================
+# OS / Editor Junk Files
+# ===============================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# JetBrains
+.idea/
+
+# ===============================
+# Cache
+# ===============================
+.cache/
+.tmp/
+temp/
+*.tmp
+*.cache
+
+# ===============================
+# Uploads / Storage (optional)
+# ===============================
+uploads/
+storage/
+public/uploads/
+
+# ===============================
+# Docker
+# ===============================
+docker-data/
+docker-compose.override.yml
+
+# ===============================
+# SSL / Keys
+# ===============================
+*.pem
+*.key
+*.cert
+*.pfx
+
+# ===============================
+# Misc
+# ===============================
+coverage/
+*.lcov
+
